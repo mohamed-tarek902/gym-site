@@ -188,6 +188,10 @@ hr{
     border: none;
     text-decoration: none;
 }
+
+
+/* footer start */
+
 .footer-cards{
     display: flex;
     justify-content: space-between;
