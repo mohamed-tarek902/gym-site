@@ -53,6 +53,8 @@ nav a {
 }
 
 /* =====header end===== */
+
+/* main start */
 .hero {
   display: flex;
   justify-content: center;
@@ -247,6 +249,11 @@ hr {
   border: 0;
   border-top: 1px solid #1f1f26;
 }
+
+/* main ends */
+
+
+/* footer starts */
 .footer-cards {
   display: flex;
   justify-content: space-between;
