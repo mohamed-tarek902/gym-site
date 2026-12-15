@@ -230,6 +230,8 @@ h1 .h1-stronger {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  padding: 10px;
+  border-radius: 15px;
 }
 .bcc-green-2 p {
   color: #0c0c0e;
@@ -240,7 +242,6 @@ h1 .h1-stronger {
   background-color: #0c0c0e;
   color: white;
   padding: 15px;
-  margin-right: 3px;
   border-radius: 25px;
   border: none;
   text-decoration: none;
