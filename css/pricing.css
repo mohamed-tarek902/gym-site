@@ -21,26 +21,22 @@ body{
     letter-spacing: 2px;
     
 }
-
 .green-dote{
     width: 11px;
     height: 11px;
     background-color: #c6f432;
     border-radius: 20px;
 }
-
 .title-p{
     color: white;
     text-decoration: none;
 
 }
-
 nav a{
     color: #b9b9bc;
     text-decoration: none;
     margin: 7px;
 }
-
 .pulse{
     color: white;
     font-weight: 700;
@@ -49,7 +45,6 @@ nav a{
     gap: 5px;
     align-items: center;
 }
-
 .title .join-us{
     background-color: #c6f432;
     padding: 14px 30px;
@@ -57,8 +52,12 @@ nav a{
     border: none;
     text-decoration: none;
     color: black;
+    transition: .5s linear;
 }
-
+.join-us:hover{
+    background-color: #2b3a18;
+    color: white;
+}
 /*=======head end========*/
 
 
@@ -66,25 +65,21 @@ nav a{
 .hero{
     margin: 20px 0;
 }
-
 .hero-child{
     display: flex;
     align-items: center;
     justify-content: start;
     gap: 10px;
 }
-
 .small-green{
     color: #c6f432;
     text-transform: capitalize;
     font-size: .9rem;
 }
-
 .small-gray{
     color: #b9b9bc;
     font-size: small;
 }
-
 .card-container{
     display: flex;
     align-items: center;
@@ -92,39 +87,33 @@ nav a{
     gap: 20px;
     flex-wrap: wrap;
 }
-
 .card-container .card .price{
     font-weight: bold;
     color: white;
     font-size: 2rem;
 }
-
 .card-container .card , .info{
     display: flex;
     flex-direction: column;
     align-items: start;
     gap: 10px;
 }
-
 .info .row{
     display: flex;
     align-items: center;
     justify-content: start;
     gap: 10px;
 }
-
 .info a{
     text-decoration: none;
     color: #c6f432;
     font-size: .8rem;
 }
-
 .card-container h3{
     color: #c6f432;
     text-transform: uppercase;
     font-size: .8rem;
 }
-
 .card-container .card{
     background: linear-gradient(150deg, #2b3a18 0%, #4c6b1f 38%, #c6f432 130%);
     padding: 20px;
@@ -135,21 +124,17 @@ nav a{
     flex-direction: column;
     flex-wrap: wrap;
 }
-
 .include{
     display: flex;
     align-items: center;
     justify-content: space-between;
     margin: 20px 0;
 }
-
-
 table{
     width: 80%;
     text-align: center;
     margin: 5px auto ;
 }
-
 td , th{
     border-bottom: 1px solid white;
     padding: 10px;
@@ -165,11 +150,9 @@ td{
     color: white;
     text-align: left;
 }
-
 .ques{
     margin-top: 50px;
 }
-
 hr{
     border: none;
     border-top: 1px solid ;
@@ -178,7 +161,6 @@ hr{
 .ques h4{
     margin-bottom: 10px;
 }
-
 .bcc-green{
     margin-top: 20px;
     display: flex;
@@ -214,36 +196,30 @@ hr{
     justify-content: space-between;
     align-items: center;
 }
-
 .footer-card{
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
 }
-
 .footer-card a{
     color: #b9b9bc;
     text-decoration: none;
     line-height: 40px;
 }
-
 .footer-card p{
     color: #b9b9bc;
     font-size: 15px;
 }
-
 .finish{
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
-
 .finish p{
     color: #b9b9bc;
     font-size: 15px;
 }
-
 .last-links a , span{
     color: #b9b9bc;
     text-decoration: none;

@@ -50,6 +50,11 @@ nav a {
   border: none;
   text-decoration: none;
   color: black;
+  transition: .5s linear;
+}
+.join-us:hover{
+  background-color: #2b3a18;
+  color: white;
 }
 /* =====header end===== */
 

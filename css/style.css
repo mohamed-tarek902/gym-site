@@ -26,9 +26,21 @@ body {
   background-color: #c6f432;
   border-radius: 20px;
 }
+.pulse{
+  animation: pulse 1s linear 0s infinite alternate;
+}
 .title-p {
+  display: inline-block;
   color: white;
   text-decoration: none;
+}
+@keyframes pulse {
+  from{
+    transform: translate(1);
+  }
+  to{
+    transform: scale(1.2);
+  }
 }
 nav a {
   color: #b9b9bc;
@@ -50,8 +62,12 @@ nav a {
   border: none;
   text-decoration: none;
   color: black;
+  transition: .5s linear;
 }
-
+.join-us:hover{
+  background-color: #2b3a18;
+  color: white;
+}
 /* =====header end===== */
 
 /* main start */
@@ -110,11 +126,22 @@ h1 .h1-stronger {
 .bcc-green {
   background-color: #c6f432;
   border: none;
+  transition: .5s linear;
+}
+.bcc-green:hover{
+  background-color: #3b4a1e;
+  color: white;
 }
 .bcc-trans {
-  background-color: transparent;
-  color: #b9b9bc;
-  border: 1px solid #b9b9bc;
+  background-color: #c6f432;
+  color: black;
+  transition: .5s linear;
+  border: none;
+}
+.bcc-trans:hover{
+  background-color: #3b4a1e;
+  color: white;
+  border: none;
 }
 .hero .hero-visual {
   flex: 0 0 46%;
@@ -181,6 +208,16 @@ h1 .h1-stronger {
   align-items: center;
   justify-content: center;
 }
+.bounce{
+  display: inline-block;
+  color: #c6f432;
+  animation: bounce .5s linear infinite alternate;
+}
+@keyframes bounce {
+  to{
+    transform: translateX(10px);
+  }
+}
 .icon-svg {
   width: 26px;
   height: 26px;
@@ -238,19 +275,22 @@ h1 .h1-stronger {
   font-weight: bold;
   font-size: 20px;
 }
-.bcc-green-2 a {
+.bcc-green-2 .pre-footer-btn {
   background-color: #0c0c0e;
   color: white;
   padding: 15px;
   border-radius: 25px;
   border: none;
   text-decoration: none;
+  transition: .5s linear;
+}
+.pre-footer-btn:hover{
+  background-color: #2b3a18;
 }
 hr {
   border: 0;
   border-top: 1px solid #1f1f26;
 }
-
 /* main ends */
 
 
