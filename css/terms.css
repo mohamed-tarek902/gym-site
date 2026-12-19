@@ -25,9 +25,21 @@ body {
   background-color: #c6f432;
   border-radius: 20px;
 }
+.pulse{
+  animation: pulse 1s linear 0s infinite alternate;
+}
 .title-p {
+  display: inline-block;
   color: white;
   text-decoration: none;
+}
+@keyframes pulse {
+  from{
+    transform: translate(1);
+  }
+  to{
+    transform: scale(1.2);
+  }
 }
 nav a {
   color: #b9b9bc;
@@ -49,6 +61,11 @@ nav a {
   border: none;
   text-decoration: none;
   color: black;
+  transition: .5s linear;
+}
+.title .join-us:hover{
+  background-color: #2b3a18;
+  color: white;
 }
 /* =====header end===== */
 

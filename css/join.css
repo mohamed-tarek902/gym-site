@@ -26,9 +26,21 @@ body {
   background-color: #c6f432;
   border-radius: 20px;
 }
+.pulse{
+  animation: pulse 1s linear 0s infinite alternate;
+}
 .title-p {
+  display: inline-block;
   color: white;
   text-decoration: none;
+}
+@keyframes pulse {
+  from{
+    transform: translate(1);
+  }
+  to{
+    transform: scale(1.2);
+  }
 }
 nav a {
   color: #b9b9bc;
@@ -102,6 +114,11 @@ form .submit{
     color: black;
     border-radius: 20px;
     cursor: pointer;
+    transition: .5s linear;
+}
+form .submit:hover{
+  background-color: #2b3a18;
+  color: white;
 }
 .right{
     border: 1px solid #26262e;
@@ -146,6 +163,10 @@ hr{
     background-color: #0c0c0e;
     padding: 10px;
     border-radius: 20px;
+    transition: .5s linear;
+}
+.bcc-green a:hover{
+  background-color: #2b3a18;
 }
 /* main ends */
 

@@ -27,10 +27,21 @@ body{
     background-color: #c6f432;
     border-radius: 20px;
 }
-.title-p{
+.pulse{
+    animation: pulse 1s linear 0s infinite alternate;
+}
+.title-p {
+    display: inline-block;
     color: white;
     text-decoration: none;
-
+}
+@keyframes pulse {
+    from{
+    transform: translate(1);
+    }
+    to{
+    transform: scale(1.2);
+    }
 }
 nav a{
     color: #b9b9bc;
@@ -123,6 +134,19 @@ nav a{
     display: flex;
     flex-direction: column;
     flex-wrap: wrap;
+}
+.bounce{
+    display: inline-block;
+    color: #c6f432;
+    animation: bounce .5s linear infinite alternate;
+}
+@keyframes bounce {
+    from{
+        transform: translate(1);
+    }
+    to{
+        transform: translateX(10px);
+    }
 }
 .include{
     display: flex;

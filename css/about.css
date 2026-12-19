@@ -26,22 +26,32 @@ body {
   background-color: #c6f432;
   border-radius: 20px;
 }
-.title-p {
-  color: white;
-  text-decoration: none;
-}
-nav a {
-  color: #b9b9bc;
-  text-decoration: none;
-  margin: 7px;
-}
-.pulse {
+.pulse{
   color: white;
   font-weight: 700;
   text-transform: uppercase;
   display: flex;
   gap: 5px;
   align-items: center;
+  animation: pulse 1s linear 0s infinite alternate;
+}
+.title-p {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+}
+@keyframes pulse {
+  from{
+    transform: translate(1);
+  }
+  to{
+    transform: scale(1.2);
+  }
+}
+nav a {
+  color: #b9b9bc;
+  text-decoration: none;
+  margin: 7px;
 }
 .title .join-us {
   background-color: #c6f432;
@@ -122,15 +132,24 @@ h1 span{
   text-decoration: none;
   padding: 10px;
   border-radius: 20px;
+  transition: .5s linear;
+}
+.join .bc-green:hover{
+  background-color: #2b3a18;
+  color: white;
 }
 .join .bc-trans{
-  background-color: transparent;
+  background-color: #c6f432;
   border-radius: 20px;
-  border: 1px solid;
   padding: 10px;
   text-decoration: none;
-  color: white;
+  color: black;
   margin-left: 20px;
+  transition: .5s linear;
+}
+.join .bc-trans:hover{
+  background-color: #2b3a18;
+  color: white;
 }
 /* main ends */
 

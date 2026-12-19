@@ -26,22 +26,32 @@ body {
   background-color: #c6f432;
   border-radius: 20px;
 }
-.title-p {
-  color: white;
-  text-decoration: none;
-}
-nav a {
-  color: #b9b9bc;
-  text-decoration: none;
-  margin: 7px;
-}
-.pulse {
+.pulse{
   color: white;
   font-weight: 700;
   text-transform: uppercase;
   display: flex;
   gap: 5px;
   align-items: center;
+  animation: pulse 1s linear 0s infinite alternate;
+}
+.title-p {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+}
+@keyframes pulse {
+  from{
+    transform: translate(1);
+  }
+  to{
+    transform: scale(1.2);
+  }
+}
+nav a {
+  color: #b9b9bc;
+  text-decoration: none;
+  margin: 7px;
 }
 .title .join-us {
   background-color: #c6f432;
@@ -50,6 +60,11 @@ nav a {
   border: none;
   text-decoration: none;
   color: black;
+  transition: .5s linear;
+}
+.title .join-us:hover{
+  background-color: #2b3a18;
+  color: white;
 }
 /* =====header end===== */
 
@@ -60,8 +75,7 @@ main {
   align-items: center;
   margin-bottom: 20px;
 }
-.small-gray,
-ul {
+.small-gray, ul {
   color: #b9b9bc;
   font-size: 0.8rem;
 }
