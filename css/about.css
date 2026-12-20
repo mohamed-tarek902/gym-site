@@ -125,6 +125,10 @@ h1 span{
   width: 300px;
   border-radius: 20px;
   border: 1px solid white;
+  transition: .5s linear;
+}
+.row .box:hover{
+  transform: scale(1.2);
 }
 .join .bc-green{
   background-color: #c6f432;
